@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bunfyk-2gigwy-wywwux.github.io/sitemap.xml
